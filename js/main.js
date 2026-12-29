@@ -34,6 +34,19 @@
     });
   }
 
+  // 1b. Brand click reliably scrolls back to top (sticky header doesn't move)
+  const brandLink = document.querySelector(".brand");
+  if (brandLink) {
+    brandLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", window.location.pathname);
+      }
+      document.querySelectorAll(".nav-link.is-active").forEach((l) => l.classList.remove("is-active"));
+    });
+  }
+
   // 2. Active nav scrollspy
   const navLinks = Array.from(document.querySelectorAll(".nav-link[data-section]"));
   const sections = navLinks
