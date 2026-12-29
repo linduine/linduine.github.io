@@ -86,6 +86,21 @@
           </text>
         </svg>`;
     }
+    if (type === "skate") {
+      return `
+        <svg viewBox="0 0 420 260" width="100%" height="100%" aria-hidden="true">
+          <path d="M 42 188 Q 145 188 210 132 T 378 148" fill="none" stroke="#dfa15c" stroke-width="2" stroke-opacity="0.75" />
+          <path d="M 76 174 Q 158 124 238 96" fill="none" stroke="#a78bfa" stroke-width="1.3" stroke-dasharray="5 4" stroke-opacity="0.7" />
+          <g transform="translate(238, 96) rotate(-18)">
+            <rect x="-24" y="-4" width="48" height="7" rx="3.5" fill="#efede7" fill-opacity="0.9" />
+            <circle cx="-13" cy="6" r="3.5" fill="#dfa15c" />
+            <circle cx="13" cy="6" r="3.5" fill="#dfa15c" />
+          </g>
+          <text x="210" y="232" text-anchor="middle" fill="#9da4b4" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.2">
+            BROWSER SKATEBOARDING GAME · NOV 2026
+          </text>
+        </svg>`;
+    }
     return `
       <svg viewBox="0 0 420 260" width="100%" height="100%" aria-hidden="true">
         <polyline

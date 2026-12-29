@@ -135,6 +135,23 @@ window.SC_ART_GALLERY = [
     links: [],
   },
   {
+    id: "skateboarding-game",
+    title: "Skateboarding Game",
+    category: "sculptures",
+    categoryLabel: "Interactive · Game",
+    year: "Nov 2026",
+    medium: "Browser game (built with Grok)",
+    summary: "Playable browser skateboarding experiment.",
+    visualType: "skate",
+    links: [
+      {
+        label: "Play ↗",
+        href: "https://bloom-tulip-turbo-rose.grok.me",
+        primary: true,
+      },
+    ],
+  },
+  {
     id: "brownian-kinetic-sketch",
     title: "Brownian",
     category: "sculptures",
