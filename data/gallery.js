@@ -25,6 +25,51 @@ window.SC_ART_GALLERY = [
     ],
   },
   {
+    id: "sculpture-magnetic-acorn-lantern",
+    title: "Magnetic Acorn Lantern (Prototype)",
+    category: "sculptures",
+    categoryLabel: "Interactive Sculptures · Video",
+    year: "2023",
+    medium: "3D-printed housing, magnetic electrical contact base, LED",
+    summary:
+      "3D-printed miniature lamp post with a detachable magnetic rotary contact dock that powers the hanging acorn lantern when seated.",
+    video: "./assets/art/video/magnetic-acorn-lantern.mp4",
+    videoStart: 2,
+    imageAlt:
+      "3D-printed miniature lamp post with a glowing amber hanging acorn lantern and detachable magnetic contact base",
+    links: [],
+  },
+  {
+    id: "sculpture-ludibrium-raven",
+    title: "Ludibrium — Motorized Raven",
+    category: "sculptures",
+    categoryLabel: "Interactive Sculptures · Video",
+    year: "2023",
+    medium: "Motorized head mechanism, emerald LED eyes, feathers, painted orb",
+    summary:
+      "Motorized feathered raven sculpture with glowing green eyes turning slowly over a crimson orb.",
+    video: "./assets/art/video/ludibrium-raven.mp4",
+    videoStart: 6,
+    imageAlt:
+      "Feathered dark raven sculpture with glowing emerald eyes turning its head above a Ludibrium label and red orb",
+    links: [],
+  },
+  {
+    id: "sculpture-moominmamma-heartbeat",
+    title: "Moominmamma with a Beating Heart",
+    category: "sculptures",
+    categoryLabel: "Interactive Sculptures · Video",
+    year: "2023",
+    medium: "Needle-felted wool, embedded pulsing heartbeat LED circuit",
+    summary:
+      "Hand-felted Moominmamma holding a wool heart with an embedded red LED pulsing in a heartbeat rhythm.",
+    video: "./assets/art/video/moominmamma-heartbeat.mp4",
+    videoStart: 5,
+    imageAlt:
+      "Needle-felted Moominmamma figurine holding a red wool heart glowing warmly from an embedded pulsing LED",
+    links: [],
+  },
+  {
     id: "sculpture-not-all-is-scary",
     title: "“Not All Is Scary What Scary Seems”",
     category: "sculptures",
@@ -52,6 +97,36 @@ window.SC_ART_GALLERY = [
     videoStart: 4,
     imageAlt:
       "Carved pumpkin fitted with brass and steel clockwork gears and glowing blue-violet side LEDs beside a smaller gear-eyed companion sculpture by candlelight",
+    links: [],
+  },
+  {
+    id: "sculpture-felted-moon-cloud",
+    title: "Night-Sky Felted Cloud",
+    category: "sculptures",
+    categoryLabel: "Interactive Sculptures · Video",
+    year: "2023",
+    medium: "Needle-felted wool, violet crescent moon & star LEDs",
+    summary:
+      "Soft needle-felted wool cloud lit from within by a violet crescent moon and cool blue star LEDs.",
+    video: "./assets/art/video/felted-moon-cloud.mp4",
+    videoStart: 3,
+    imageAlt:
+      "Grey needle-felted wool cloud glowing in the dark with a purple crescent moon and icy blue star lights",
+    links: [],
+  },
+  {
+    id: "sculpture-winter-boat-lantern",
+    title: "Winter Boat Lantern",
+    category: "sculptures",
+    categoryLabel: "Interactive Sculptures · Video",
+    year: "2023",
+    medium: "Translucent boat vessel, sculpted tree, dried citrus, micro-LEDs",
+    summary:
+      "Blue-lit translucent vessel holding a painted pine tree with micro fairy lights, pinecones, and a miniature owl.",
+    video: "./assets/art/video/winter-boat-lantern.mp4",
+    videoStart: 2,
+    imageAlt:
+      "Translucent ice-blue glowing boat vessel containing a swirling painted tree with colorful micro-LEDs, pinecones, and a ceramic owl",
     links: [],
   },
   {
@@ -96,6 +171,23 @@ window.SC_ART_GALLERY = [
     ],
   },
   {
+    id: "skateboarding-game",
+    title: "Skateboarding Game",
+    category: "sculptures",
+    categoryLabel: "Interactive · Game",
+    year: "Nov 2026",
+    medium: "Browser game (built with Grok)",
+    summary: "Playable browser skateboarding experiment.",
+    visualType: "skate",
+    links: [
+      {
+        label: "Play ↗",
+        href: "https://bloom-tulip-turbo-rose.grok.me",
+        primary: true,
+      },
+    ],
+  },
+  {
     id: "sketch-pumpkin-punk",
     title: "Pumpkin Punk",
     category: "sketches",
@@ -133,23 +225,6 @@ window.SC_ART_GALLERY = [
     imageAlt:
       "Anatomical plate showing internal violet plasma chambers and articulated structural ribs of the Titan entity",
     links: [],
-  },
-  {
-    id: "skateboarding-game",
-    title: "Skateboarding Game",
-    category: "sculptures",
-    categoryLabel: "Interactive · Game",
-    year: "Nov 2026",
-    medium: "Browser game (built with Grok)",
-    summary: "Playable browser skateboarding experiment.",
-    visualType: "skate",
-    links: [
-      {
-        label: "Play ↗",
-        href: "https://bloom-tulip-turbo-rose.grok.me",
-        primary: true,
-      },
-    ],
   },
   {
     id: "brownian-kinetic-sketch",
