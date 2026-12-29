@@ -247,23 +247,31 @@ html[data-theme="light"] .ambient-canvas {
 
 .hero-title {
   margin: 0;
-  max-width: 16ch;
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 6vw, 4.4rem);
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
   font-weight: 400;
-  line-height: 1.07;
+  line-height: 1.08;
   letter-spacing: -0.025em;
 }
 
-.hero-title em {
+.hero-tagline {
+  margin: 0.9rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  font-weight: 350;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.hero-tagline em {
   font-style: italic;
   color: var(--accent-amber);
 }
 
 .hero-lead {
-  margin: 1.4rem 0 0;
+  margin: 1.15rem 0 0;
   max-width: 60ch;
-  font-size: clamp(1.02rem, 1.5vw, 1.16rem);
+  font-size: clamp(1rem, 1.4vw, 1.1rem);
   color: var(--ink-muted);
 }
 
