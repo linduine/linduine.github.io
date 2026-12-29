@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nina Selezneva — sciencecommitter.info</title>
+  <meta
+    name="description"
+    content="Nina Selezneva — visual neuroscience & biomedical AI research, 10+ years of software and data engineering, and interactive sci-art, sculptures, and sketches."
+  />
+  <meta property="og:title" content="Nina Selezneva — sciencecommitter.info" />
+  <meta
+    property="og:description"
+    content="Research, Engineering, Art Projects, and About. Building, researching, and stress-testing things."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sciencecommitter.info/" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23090b10'/%3E%3Ccircle cx='16' cy='16' r='10.5' fill='none' stroke='%23dfa15c' stroke-width='1.5' opacity='0.85'/%3E%3Cellipse cx='16' cy='16' rx='13' ry='5.2' transform='rotate(-26 16 16)' fill='none' stroke='%23a78bfa' stroke-width='1.2' opacity='0.75'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%23efede7'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#research">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="sciencecommitter.info home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">sciencecommitter<span class="brand-tld">.info</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary sections">
+        <a href="#research" class="nav-link" data-section="research">Research</a>
+        <a href="#engineering" class="nav-link" data-section="engineering">Engineering</a>
+        <a href="#art" class="nav-link" data-section="art">Art Projects</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Toggle dark / light theme"
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-label="Introduction">
+      <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          Nina Selezneva &middot; Research &middot; Systems &middot; Art
+        </p>
+        <h1 class="hero-title">
+          Building, researching,<br />
+          and <em>stress-testing</em> things.
+        </h1>
+        <p class="hero-lead">
+          Visual neuroscience and confound-controlled evaluation of biomedical AI,
+          grounded in 10+ years of software and data engineering — alongside
+          speculative sci-art, interactive sculptures, and sketches.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#research">Explore Research</a>
+          <a class="btn btn-ghost" href="#art">Art &amp; Sculptures</a>
+          <a class="btn btn-ghost" href="./cv/Nina_Selezneva_CV_2027.pdf" target="_blank" rel="noopener">CV (EN)</a>
+          <a class="btn btn-ghost" href="./cv/Nina_Selezneva_CV_2027_FR.pdf" target="_blank" rel="noopener">CV (FR)</a>
+        </div>
+
+        <div class="section-index" aria-label="Site directory">
+          <a class="index-card" href="#research">
+            <span class="index-num">01</span>
+            <span class="index-name">Research</span>
+            <span class="index-desc">7T fMRI colour decoding, zero-colour baselines, pathology FM audits</span>
+          </a>
+          <a class="index-card" href="#engineering">
+            <span class="index-num">02</span>
+            <span class="index-name">Engineering</span>
+            <span class="index-desc">Open-source scientific tools &amp; 10+ yrs distributed data systems</span>
+          </a>
+          <a class="index-card" href="#art">
+            <span class="index-num">03</span>
+            <span class="index-name">Art Projects</span>
+            <span class="index-desc">Living Planets, Titan Plasma Dragon, interactive sculptures &amp; sketches</span>
+          </a>
+          <a class="index-card" href="#about">
+            <span class="index-num">04</span>
+            <span class="index-name">About</span>
+            <span class="index-desc">Physics to M2 AI for One Health, teaching, CVs &amp; contact</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. RESEARCH -->
+    <section class="section" id="research" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">01 &middot; Research</p>
+          <h2 class="section-title" id="research-heading">Confound-controlled science</h2>
+          <p class="section-sub">
+            Empirical studies asking what neural representations and foundation models actually use —
+            before trusting benchmark scores at face value.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <!-- Project 1: c_floor -->
+          <article class="card research-card">
+            <button
+              type="button"
+              class="media-frame media-zoom"
+              data-lightbox-src="./assets/img/cfloor-showcase.jpg"
+              data-lightbox-title="c_floor — Zero-Colour Baselines on Dermoscopy &amp; H&amp;E Pathology"
+              data-lightbox-caption="Luminance-only zero-colour baselines (LuminanceFloor) and matched-L* counterfactual controls expose how high RGB SSIM masks colour errors and how fixed RGB classifiers shift under uniform stain tint."
+              aria-label="Inspect c_floor visual showcase"
+            >
+              <img
+                src="./assets/img/cfloor-showcase.jpg"
+                alt="c_floor counterfactual colour audit across DermaMNIST dermoscopy and PathMNIST H&amp;E histopathology tiles"
+                loading="lazy"
+              />
+              <span class="media-badge">Inspect figure ↗</span>
+            </button>
+
+            <div class="card-body">
+              <div class="meta-row">
+                <span class="mono-tag">Dec 2026 – present</span>
+                <span class="mono-tag accent-amber">Open-Source Library + Study</span>
+              </div>
+              <h3 class="card-title">
+                <code>c_floor</code> — Zero-Colour Baselines &amp; Counterfactual Auditing of Pathology Foundation Models
+              </h3>
+              <p class="card-text">
+                A model-agnostic Python library (<code>SemanticFloor</code>, <code>LuminanceFloor</code>, and
+                matched-<code>L*</code> counterfactual controls: <code>grayscale</code> and uniform <code>MeanTint</code>)
+                paired with a four-model audit of open H&amp;E pathology foundation models
+                (<strong>Phikon</strong>, <strong>Phikon-v2</strong>, <strong>Kaiko</strong>, <strong>Lunit</strong>)
+                against natural <strong>DINOv2</strong> across PathMNIST, BreakHis (81 patients, 5 random 3-fold splits),
+                and CAMELYON17 (43 patients, 5 hospitals).
+              </p>
+              <ul class="key-points">
+                <li>Fixed RGB probes lose more accuracy under a plausible uniform pink tint than under grayscale on PathMNIST and BreakHis.</li>
+                <li>Refitting a probe on tinted inputs (<code>MeanTintProbe</code>) recovers accuracy — showing a decision-boundary shift rather than destroyed morphology.</li>
+                <li>Block-by-block CLS vs. mean-patch probing reveals that token readout choice alters tint sensitivity across network depth.</li>
+              </ul>
+              <div class="tag-list">
+                <span>Python</span>
+                <span>CIELAB</span>
+                <span>H&amp;E Pathology</span>
+                <span>Vision Transformers</span>
+                <span>v0.4.2</span>
+              </div>
+              <div class="link-row">
+                <a class="link-pill primary" href="https://linduine.github.io/c_floor/" target="_blank" rel="noopener">Interactive Walkthrough ↗</a>
+                <a class="link-pill" href="https://github.com/linduine/c_floor" target="_blank" rel="noopener">Code (v0.4.2) ↗</a>
+                <a class="link-pill" href="https://github.com/linduine/c_floor/tree/exp/foundation-model-replication" target="_blank" rel="noopener">Pathology FM Study ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: NSD Visual Cortex Color -->
+          <article class="card research-card">
+            <div class="media-frame media-diagram" aria-hidden="true">
+              <svg viewBox="0 0 640 360" class="nsd-svg" role="img" aria-label="Schematic of NSD 7T fMRI colour decoding and content residualisation">
+                <defs>
+                  <linearGradient id="specGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#60a5fa" />
+                    <stop offset="35%" stop-color="#a78bfa" />
+                    <stop offset="70%" stop-color="#dfa15c" />
+                    <stop offset="100%" stop-color="#f87171" />
+                  </linearGradient>
+                  <linearGradient id="lumaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#272c38" />
+                    <stop offset="100%" stop-color="#d4d8e2" />
+                  </linearGradient>
+                </defs>
+                <rect width="640" height="360" fill="#0d1017" />
+                <g opacity="0.2" stroke="#94a3b8" stroke-width="0.6">
+                  <line x1="40" y1="60" x2="600" y2="60" />
+                  <line x1="40" y1="150" x2="600" y2="150" />
+                  <line x1="40" y1="240" x2="600" y2="240" />
+                  <line x1="40" y1="305" x2="600" y2="305" />
+                </g>
+
+                <text x="40" y="38" fill="#8f96a6" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.2">
+                  7T fMRI · NATURAL SCENES DATASET · 8 SUBJECTS · 213,000 TRIALS
+                </text>
+
+                <!-- Pipeline nodes -->
+                <rect x="40" y="82" width="140" height="72" rx="10" fill="#141925" stroke="#2d3548" />
+                <text x="110" y="112" text-anchor="middle" fill="#efede7" font-family="Inter, sans-serif" font-size="13" font-weight="600">Visual Cortex</text>
+                <text x="110" y="132" text-anchor="middle" fill="#8f96a6" font-family="JetBrains Mono, monospace" font-size="10.5">Early → Higher ROIs</text>
+
+                <line x1="180" y1="118" x2="236" y2="118" stroke="#dfa15c" stroke-width="1.6" stroke-dasharray="4 3" />
+                <polygon points="236,113 246,118 236,123" fill="#dfa15c" />
+
+                <rect x="248" y="82" width="160" height="72" rx="10" fill="#141925" stroke="#a78bfa" stroke-opacity="0.55" />
+                <text x="328" y="110" text-anchor="middle" fill="#efede7" font-family="Inter, sans-serif" font-size="13" font-weight="600">Content Control</text>
+                <text x="328" y="130" text-anchor="middle" fill="#a78bfa" font-family="JetBrains Mono, monospace" font-size="10.5">80 COCO Residualisation</text>
+
+                <line x1="408" y1="118" x2="462" y2="118" stroke="#a78bfa" stroke-width="1.6" />
+                <polygon points="462,113 472,118 462,123" fill="#a78bfa" />
+
+                <rect x="474" y="82" width="126" height="72" rx="10" fill="#141925" stroke="#dfa15c" stroke-opacity="0.55" />
+                <text x="537" y="110" text-anchor="middle" fill="#efede7" font-family="Inter, sans-serif" font-size="13" font-weight="600">11 Colour Terms</text>
+                <text x="537" y="130" text-anchor="middle" fill="#dfa15c" font-family="JetBrains Mono, monospace" font-size="10.5">Chromatic vs. Luma</text>
+
+                <!-- Chromatic vs Achromatic conceptual bars -->
+                <text x="40" y="205" fill="#c7cbd4" font-family="Inter, sans-serif" font-size="12">Chromatic readout (content-predictable component)</text>
+                <rect x="40" y="216" width="560" height="14" rx="7" fill="#161b26" />
+                <rect x="40" y="216" width="420" height="14" rx="7" fill="url(#specGrad)" opacity="0.9" />
+
+                <text x="40" y="266" fill="#c7cbd4" font-family="Inter, sans-serif" font-size="12">Achromatic / luminance readout (early visual cortex lead)</text>
+                <rect x="40" y="277" width="560" height="14" rx="7" fill="#161b26" />
+                <rect x="40" y="277" width="320" height="14" rx="7" fill="url(#lumaGrad)" opacity="0.9" />
+
+                <text x="40" y="334" fill="#8f96a6" font-family="JetBrains Mono, monospace" font-size="10.5">
+                  NEUROSCIENCE 2026 · POSTER LBP039.38 · INTERACTIVE D3 METHODS COMPANION
+                </text>
+              </svg>
+            </div>
+
+            <div class="card-body">
+              <div class="meta-row">
+                <span class="mono-tag">2026 – present</span>
+                <span class="mono-tag accent-violet">Neuroscience 2026 · LBP039.38</span>
+              </div>
+              <h3 class="card-title">
+                Is color in the human visual cortex chromatic or content-predictable?
+              </h3>
+              <p class="card-text">
+                Noticed that fMRI-to-image reconstructions (MindEye2) recover scene geometry cleanly yet
+                frequently render colours that differ from the ground-truth image. Built an independent,
+                confound-controlled decoding study on the MindEye2 release of the <strong>Natural Scenes Dataset</strong>
+                (7T fMRI, 8 participants, 213,000 trials), mentored by R. Goel, quantifying how much colour
+                decodable from human visual cortex is explained by scene content alone.
+              </p>
+              <ul class="key-points">
+                <li>Separates chromatic colour terms from achromatic luminance targets across the visual hierarchy.</li>
+                <li>Applies explicit semantic content residualisation (80 COCO categories) to isolate pure chromatic signal from memory-colour / object priors.</li>
+                <li>Accompanied by a peer-level interactive D3.js statistical methods companion website.</li>
+              </ul>
+              <div class="tag-list">
+                <span>7T fMRI</span>
+                <span>Visual Neuroscience</span>
+                <span>NSD / MindEye2</span>
+                <span>Confound Control</span>
+              </div>
+              <div class="link-row">
+                <a class="link-pill primary" href="https://linduine.github.io/nsd-color-methods/" target="_blank" rel="noopener">Methods Companion ↗</a>
+                <a class="link-pill" href="https://zenodo.org/records/23973001" target="_blank" rel="noopener">Zenodo Preprint ↗</a>
+                <a class="link-pill" href="https://github.com/linduine/brain2vision-nsd-color" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. ENGINEERING -->
+    <section class="section section-alt" id="engineering" aria-labelledby="engineering-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">02 &middot; Engineering</p>
+          <h2 class="section-title" id="engineering-heading">Systems built to hold up</h2>
+          <p class="section-sub">
+            10+ years of senior software, backend, privacy, and high-throughput data engineering —
+            paired with reproducible scientific Python packages and interactive web companions.
+          </p>
+        </div>
+
+        <!-- Open-source & scientific tooling -->
+        <h3 class="sub-heading">Open-Source &amp; Scientific Tooling</h3>
+        <div class="tool-grid">
+          <a class="card tool-card" href="https://github.com/linduine/c_floor" target="_blank" rel="noopener">
+            <div class="tool-top">
+              <span class="mono-tag accent-amber">Python · Library</span>
+              <span class="tool-arrow">↗</span>
+            </div>
+            <h4><code>c_floor</code></h4>
+            <p>Pure NumPy/SciPy/scikit-image library for zero-colour baselines and matched-<code>L*</code> counterfactual image controls. 21 unit tests, CI, zero-download demos.</p>
+          </a>
+
+          <a class="card tool-card" href="https://linduine.github.io/nsd-color-methods/" target="_blank" rel="noopener">
+            <div class="tool-top">
+              <span class="mono-tag accent-violet">D3.js · Interactive</span>
+              <span class="tool-arrow">↗</span>
+            </div>
+            <h4><code>nsd-color-methods</code></h4>
+            <p>Single-file interactive D3.js v7 methods and statistics walkthrough explaining fMRI colour decoding, residualisation controls, and model caveats.</p>
+          </a>
+
+          <a class="card tool-card" href="https://github.com/linduine/mindeye2-lite" target="_blank" rel="noopener">
+            <div class="tool-top">
+              <span class="mono-tag">PyTorch · fMRI</span>
+              <span class="tool-arrow">↗</span>
+            </div>
+            <h4><code>mindeye2-lite</code></h4>
+            <p>Lightweight tooling around MindEye2 fMRI-to-vision workflows for controlled experiments on NSD representations.</p>
+          </a>
+
+          <a class="card tool-card" href="https://github.com/linduine/ExoplanetsSearchRV" target="_blank" rel="noopener">
+            <div class="tool-top">
+              <span class="mono-tag">Astrophysics · Signal</span>
+              <span class="tool-arrow">↗</span>
+            </div>
+            <h4><code>ExoplanetsSearchRV</code></h4>
+            <p>Radial-velocity exoplanet signal search and periodogram analysis rooted in space physics and first-principles modelling.</p>
+          </a>
+        </div>
+
+        <!-- Industry experience timeline -->
+        <h3 class="sub-heading">Industry Engineering Track Record (10+ Years)</h3>
+        <div class="ledger">
+          <div class="ledger-item">
+            <div class="ledger-date">Aug 2024 – present</div>
+            <div class="ledger-content">
+              <div class="ledger-role"><strong>Senior Data Engineer (contract)</strong> &middot; Accenture Poland</div>
+              <p>Designed and automated key control indicators for a risk analytics team on assignment at a large social-media platform; built and optimised high-throughput Big Data pipelines, supported regulatory requests, and built a monitoring visualisation suite.</p>
+            </div>
+          </div>
+
+          <div class="ledger-item">
+            <div class="ledger-date">Dec 2023 – Jul 2024</div>
+            <div class="ledger-content">
+              <div class="ledger-role"><strong>Senior Software Engineer &amp; Team Lead, Data Privacy</strong> &middot; Affirm Poland</div>
+              <p>Stepped in during week one to co-lead a production incident to full resolution while protecting junior staff from burnout. Improved efficiency and stability across GDPR, CCPA, and PIPEDA pipelines. <em>Affirm SPOT Excellence Award (2024).</em></p>
+            </div>
+          </div>
+
+          <div class="ledger-item">
+            <div class="ledger-date">Sep 2022 – Oct 2023</div>
+            <div class="ledger-content">
+              <div class="ledger-role"><strong>Senior Data Engineer</strong> &middot; Vention</div>
+              <p>Built a computer-vision proof of concept (video processing, text recognition), co-built an NLP proof of concept visualising internal business processes, and mentored colleagues on Apache Spark.</p>
+            </div>
+          </div>
+
+          <div class="ledger-item">
+            <div class="ledger-date">May 2019 – May 2022</div>
+            <div class="ledger-content">
+              <div class="ledger-role"><strong>Python &amp; Big Data Developer</strong> &middot; Credit Suisse</div>
+              <p>Built Java/Spring Boot authentication and authorisation services; extended a data-warehouse-over-lake platform from data-quality discovery to production; cut multirow cluster updates from minutes to milliseconds; sole interviewer and onboarding lead for a new Big Data team. <em>10&times; Rave Gold Bar &amp; IT Annual Rewards Winner (2020).</em></p>
+            </div>
+          </div>
+
+          <div class="ledger-item">
+            <div class="ledger-date">May 2018 – Apr 2019</div>
+            <div class="ledger-content">
+              <div class="ledger-role"><strong>Junior Software Engineer</strong> &middot; EY GDS <span class="muted">(earlier roles 2013 – 2018)</span></div>
+              <p>Full-stack Java and TypeScript/Angular Big Data tooling, KPI visualisation portal, and a machine-learning proof of concept over Jira data. <em>EY GDS SPOT Award (2018).</em></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="credentials-strip">
+          <div class="cred-block">
+            <span class="cred-label">Core Stack</span>
+            <p>Python, PyTorch, NumPy, SciPy, scikit-learn, scikit-image, Hugging Face (<code>transformers</code>, <code>timm</code>), PySpark, Databricks, FastAPI, Java / Spring Boot, TypeScript, Docker, Kubernetes, AWS / GCP / Azure, GDPR / CCPA / PIPEDA.</p>
+          </div>
+          <div class="cred-block">
+            <span class="cred-label">Certifications &amp; Hackathons</span>
+            <p>Databricks Accredited AWS Platform Architect (2024) &middot; HackZurich Holcim Maqer Challenge Winner (2022) &middot; Smart Energy Prague City of Prague &amp; &Scaron;koda Auto Prizes (2017).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. ART PROJECTS -->
+    <section class="section" id="art" aria-labelledby="art-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">03 &middot; Art Projects</p>
+          <h2 class="section-title" id="art-heading">Sci-art, interactive sculptures &amp; sketches</h2>
+          <p class="section-sub">
+            Where speculative physics, human–AI dialogue, kinetic form, and drawing meet.
+            Click any plate to inspect full-size with notes.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter art projects">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="sci-art" role="tab" aria-selected="false">Sci-Art</button>
+          <button type="button" class="filter-btn" data-filter="sculptures" role="tab" aria-selected="false">Interactive Sculptures</button>
+          <button type="button" class="filter-btn" data-filter="sketches" role="tab" aria-selected="false">Sketches</button>
+        </div>
+
+        <!-- Gallery rendered dynamically from data/gallery.js -->
+        <div class="art-grid" id="art-grid" aria-live="polite"></div>
+
+        <!-- Studio Bench note for incoming physical/digital sculptures & sketches -->
+        <div class="studio-note" id="studio-note">
+          <div class="studio-note-inner">
+            <span class="mono-tag accent-violet">On the Workbench</span>
+            <h3>Hardware &amp; Interactive Sculpture Notes</h3>
+            <p>
+              Currently prototyping embedded optical &amp; vision-driven sculptures — including a
+              global-shutter camera study (Raspberry Pi 5 + IMX296) and a transparent-OLED
+              3D Lissajous optical mirror ring (Raspberry Pi Pico 2). New videos and sketches
+              join this archive via <code>data/gallery.js</code>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. ABOUT -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">04 &middot; About</p>
+          <h2 class="section-title" id="about-heading">First principles across disciplines</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main">
+            <p class="about-lead">
+              I'm <strong>Nina Selezneva</strong> — an MSc (M2) candidate in Health Engineering
+              (<em>AI for One Health</em>) at Universit&eacute; Grenoble Alpes, with a BSc in Elementary Particle Physics,
+              an M1 in Physics and Chemistry of Space, and over a decade of experience as a senior
+              software, backend, and big data engineer.
+            </p>
+            <p>
+              The thread connecting my research, engineering, and art is curiosity about how systems
+              actually behave under stress: whether that means residualising scene content in 7T fMRI
+              recordings, testing pathology foundation models with matched-luminance stain counterfactuals,
+              debugging distributed data pipelines under incident load, or sketching non-biological
+              ecologies and interactive sculptural forms.
+            </p>
+            <p>
+              Alongside technical work, I have spent years mentoring career changers into engineering
+              roles and teaching physics, mathematics, and OpenCV to secondary-school students — and
+              completed postgraduate training in psychology, neuropsychology, and cognitive science.
+            </p>
+
+            <div class="availability-box">
+              <div class="avail-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                Available Feb – early Mar 2027
+              </div>
+              <p>
+                Seeking a 6-month <strong>M2 end-of-studies research internship</strong> (EMEA / remote or hybrid,
+                based in Poland), with strong interest in transitioning into a permanent
+                <strong>research / research-engineering role or a PhD</strong> in computational pathology,
+                biomedical AI, or visual/cognitive neuroscience.
+              </p>
+              <div class="link-row">
+                <a class="link-pill primary" href="./cv/Nina_Selezneva_CV_2027.pdf" target="_blank" rel="noopener">Download CV — English (PDF) ↓</a>
+                <a class="link-pill" href="./cv/Nina_Selezneva_CV_2027_FR.pdf" target="_blank" rel="noopener">T&eacute;l&eacute;charger CV — Fran&ccedil;ais (PDF) ↓</a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-side">
+            <div class="side-card">
+              <h3>Education</h3>
+              <ul class="clean-list">
+                <li><strong>MSc (M2) Health Engineering — AI for One Health</strong><span>Universit&eacute; Grenoble Alpes · 2026–2027</span></li>
+                <li><strong>Postgraduate Certificates: Neuropsychology, AI, Cognitive Science</strong><span>WSKZ Poland · 2026</span></li>
+                <li><strong>Professional Retraining: Psychology (EMDR &amp; trauma-aware)</strong><span>2025</span></li>
+                <li><strong>MSc (M1) Physics &amp; Chemistry of Space</strong><span>Aix-Marseille Universit&eacute; (AMIDEX Scholar) · 2017</span></li>
+                <li><strong>BSc Physics (Elementary Particle Physics)</strong><span>Novosibirsk State University · 2015</span></li>
+              </ul>
+            </div>
+
+            <div class="side-card">
+              <h3>Teaching &amp; Languages</h3>
+              <ul class="clean-list">
+                <li><strong>IT &amp; STEM Mentor (2020–2023)</strong><span>Mentored career changers into engineering roles</span></li>
+                <li><strong>Physics, Math &amp; OpenCV Instructor (2013–2016)</strong><span>Summer-school co-organiser &amp; competition mentor</span></li>
+                <li><strong>Languages</strong><span>English (fluent, C2) &middot; Russian (native) &middot; Polish (professional) &middot; French &amp; German (working)</span></li>
+              </ul>
+            </div>
+
+            <div class="side-card">
+              <h3>Contact &amp; Profiles</h3>
+              <div class="contact-links">
+                <a href="mailto:sirin.nina@gmail.com">sirin.nina@gmail.com ↗</a>
+                <a href="https://github.com/linduine" target="_blank" rel="noopener">github.com/linduine ↗</a>
+                <a href="https://www.linkedin.com/in/sciencecommitter" target="_blank" rel="noopener">linkedin.com/in/sciencecommitter ↗</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Nina Selezneva &middot; <code>sciencecommitter.info</code></p>
+      <p class="footer-links">
+        <a href="#research">Research</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#art">Art Projects</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/linduine" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-panel">
+      <button type="button" class="lightbox-close" data-close-lightbox aria-label="Close viewer">&times;</button>
+      <div class="lightbox-media" id="lightbox-media"></div>
+      <div class="lightbox-meta">
+        <p class="mono-tag" id="lightbox-tag"></p>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-caption"></p>
+        <div class="link-row" id="lightbox-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./data/gallery.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
