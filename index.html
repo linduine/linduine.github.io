@@ -118,10 +118,10 @@
                 Available Feb – early Mar 2027
               </div>
               <p>
-                Seeking a 6-month <strong>M2 end-of-studies research internship</strong> (remote worldwide,
-                or hybrid/on-site in EMEA — based in Poland), with strong interest in transitioning into a permanent
+                Seeking a 6-month <strong>M2 end-of-studies research internship</strong> (remote,
+                or hybrid/on-site in EMEA — based in Poland), with interest in continuing into a
                 <strong>research / research-engineering role or a PhD</strong> in computational pathology,
-                biomedical AI, or visual/cognitive neuroscience.
+                medical imaging, or visual/cognitive neuroscience.
               </p>
               <div class="link-row">
                 <a class="link-pill primary" href="./cv/Nina_Selezneva_CV_2027.pdf" target="_blank" rel="noopener">Download CV — English (PDF) ↓</a>
@@ -199,23 +199,23 @@
             <div class="card-body">
               <div class="meta-row">
                 <span class="mono-tag">Dec 2026 – present</span>
-                <span class="mono-tag accent-amber">Open-Source Library + Study</span>
+                <span class="mono-tag accent-amber">Python library &amp; study</span>
               </div>
               <h3 class="card-title">
                 <code>c_floor</code> — Zero-Colour Baselines &amp; Counterfactual Auditing of Pathology Foundation Models
               </h3>
               <p class="card-text">
-                A model-agnostic Python library (<code>SemanticFloor</code>, <code>LuminanceFloor</code>, and
+                Model-agnostic Python library (<code>SemanticFloor</code>, <code>LuminanceFloor</code>, and
                 matched-<code>L*</code> counterfactual controls: <code>grayscale</code> and uniform <code>MeanTint</code>)
-                paired with a four-model audit of open H&amp;E pathology foundation models
+                paired with an audit of four open H&amp;E pathology foundation models
                 (<strong>Phikon</strong>, <strong>Phikon-v2</strong>, <strong>Kaiko</strong>, <strong>Lunit</strong>)
-                against natural <strong>DINOv2</strong> across PathMNIST, BreakHis (81 patients, 5 random 3-fold splits),
+                against natural <strong>DINOv2</strong> on PathMNIST, BreakHis (81 patients, 5 random 3-fold splits),
                 and CAMELYON17 (43 patients, 5 hospitals).
               </p>
               <ul class="key-points">
-                <li>Fixed RGB probes lose more accuracy under a plausible uniform pink tint than under grayscale on PathMNIST and BreakHis.</li>
-                <li>Refitting a probe on tinted inputs (<code>MeanTintProbe</code>) recovers accuracy — showing a decision-boundary shift rather than destroyed morphology.</li>
-                <li>Block-by-block CLS vs. mean-patch probing reveals that token readout choice alters tint sensitivity across network depth.</li>
+                <li>Fixed RGB probes drop further under a uniform pink tint than under grayscale on PathMNIST (4/4 pathology models) and BreakHis (3/4 across 5 random splits), but not on CAMELYON17.</li>
+                <li>Refitting a probe on tinted inputs (<code>MeanTintProbe</code>) recovers accuracy — indicating a decision-boundary shift rather than lost morphology.</li>
+                <li>Block-by-block CLS vs. mean-patch probing shows readout choice changes tint sensitivity across depth (larger effect in CLS than mean-pooled patch tokens).</li>
               </ul>
               <div class="tag-list">
                 <span>Python</span>
@@ -303,16 +303,16 @@
                 Is color in the human visual cortex chromatic or content-predictable?
               </h3>
               <p class="card-text">
-                Noticed that fMRI-to-image reconstructions (MindEye2) recover scene geometry cleanly yet
-                frequently render colours that differ from the ground-truth image. Built a
-                confound-controlled decoding study on the MindEye2 release of the <strong>Natural Scenes Dataset</strong>
-                (7T fMRI, 8 participants, 213,000 trials), mentored by R. Goel, quantifying how much colour
-                decodable from human visual cortex is explained by scene content alone.
+                fMRI-to-image reconstructions (MindEye2) recover scene layout cleanly yet often render
+                colours that differ from the original image. On the MindEye2 release of the
+                <strong>Natural Scenes Dataset</strong> (7T fMRI, 8 participants, 213,000 trials;
+                mentored by R. Goel), I quantified how much colour decodable from visual cortex is
+                predicted by scene content alone.
               </p>
               <ul class="key-points">
-                <li>Separates chromatic colour terms from achromatic luminance targets across the visual hierarchy.</li>
-                <li>Applies explicit semantic content residualisation (80 COCO categories) to isolate pure chromatic signal from memory-colour / object priors.</li>
-                <li>Accompanied by a peer-level interactive D3.js statistical methods companion website.</li>
+                <li>Separates 11 chromatic colour terms from luminance targets across early and higher visual cortex.</li>
+                <li>Residualises 80 COCO object categories to separate chromatic signal from scene-content and memory-colour priors.</li>
+                <li>Paired with an interactive D3.js statistical methods walkthrough.</li>
               </ul>
               <div class="tag-list">
                 <span>7T fMRI</span>
@@ -343,7 +343,7 @@
         </div>
 
         <!-- Open-source & scientific tooling -->
-        <h3 class="sub-heading">Open-Source &amp; Scientific Tooling</h3>
+        <h3 class="sub-heading">Selected Repositories</h3>
         <div class="tool-grid">
           <a class="card tool-card" href="https://github.com/linduine/c_floor" target="_blank" rel="noopener">
             <div class="tool-top">
@@ -351,16 +351,16 @@
               <span class="tool-arrow">↗</span>
             </div>
             <h4><code>c_floor</code></h4>
-            <p>Pure NumPy/SciPy/scikit-image library for zero-colour baselines and matched-<code>L*</code> counterfactual image controls. 21 unit tests, CI, zero-download demos.</p>
+            <p>NumPy/SciPy/scikit-image library for zero-colour baselines and matched-<code>L*</code> counterfactual image controls. 21 unit tests, CI, runnable examples.</p>
           </a>
 
           <a class="card tool-card" href="https://linduine.github.io/nsd-color-methods/" target="_blank" rel="noopener">
             <div class="tool-top">
-              <span class="mono-tag accent-violet">D3.js · Interactive</span>
+              <span class="mono-tag accent-violet">D3.js · Methods</span>
               <span class="tool-arrow">↗</span>
             </div>
             <h4><code>nsd-color-methods</code></h4>
-            <p>Single-file interactive D3.js v7 methods and statistics walkthrough explaining fMRI colour decoding, residualisation controls, and model caveats.</p>
+            <p>Single-file D3.js v7 methods and statistics companion for the NSD visual-cortex colour study.</p>
           </a>
 
           <a class="card tool-card" href="https://github.com/linduine/mindeye2-lite" target="_blank" rel="noopener">
@@ -369,7 +369,7 @@
               <span class="tool-arrow">↗</span>
             </div>
             <h4><code>mindeye2-lite</code></h4>
-            <p>Lightweight tooling around MindEye2 fMRI-to-vision workflows for controlled experiments on NSD representations.</p>
+            <p>Lightweight wrapper around MindEye2 fMRI-to-vision pipelines for NSD experiments.</p>
           </a>
 
           <a class="card tool-card" href="https://github.com/linduine/ExoplanetsSearchRV" target="_blank" rel="noopener">
@@ -378,18 +378,18 @@
               <span class="tool-arrow">↗</span>
             </div>
             <h4><code>ExoplanetsSearchRV</code></h4>
-            <p>Radial-velocity exoplanet signal search and periodogram analysis rooted in space physics and first-principles modelling.</p>
+            <p>Radial-velocity exoplanet signal search and periodogram analysis.</p>
           </a>
         </div>
 
         <!-- Industry experience timeline -->
-        <h3 class="sub-heading">Industry Engineering Track Record (10+ Years)</h3>
+        <h3 class="sub-heading">Engineering Experience</h3>
         <div class="ledger">
           <div class="ledger-item">
             <div class="ledger-date">Aug 2024 – present</div>
             <div class="ledger-content">
               <div class="ledger-role"><strong>Senior Data Engineer (contract)</strong> &middot; Accenture Poland</div>
-              <p>Designed and automated key control indicators for a risk analytics team on assignment at a large social-media platform; built and optimised high-throughput Big Data pipelines, supported regulatory requests, and built a monitoring visualisation suite.</p>
+              <p>Designed and automated key control indicators for risk analytics on a large social-media platform; maintained high-throughput Big Data pipelines, regulatory reporting, and monitoring dashboards.</p>
             </div>
           </div>
 
@@ -397,7 +397,7 @@
             <div class="ledger-date">Dec 2023 – Jul 2024</div>
             <div class="ledger-content">
               <div class="ledger-role"><strong>Senior Software Engineer &amp; Team Lead, Data Privacy</strong> &middot; Affirm Poland</div>
-              <p>Stepped in during week one to co-lead a production incident to full resolution while protecting junior staff from burnout. Improved efficiency and stability across GDPR, CCPA, and PIPEDA pipelines. <em>Affirm SPOT Excellence Award (2024).</em></p>
+              <p>Co-led a production incident to resolution in week one while rotating junior staff off-call. Maintained and improved GDPR, CCPA, and PIPEDA data-privacy pipelines. <em>Affirm SPOT Excellence Award (2024).</em></p>
             </div>
           </div>
 
@@ -405,7 +405,7 @@
             <div class="ledger-date">Sep 2022 – Oct 2023</div>
             <div class="ledger-content">
               <div class="ledger-role"><strong>Senior Data Engineer</strong> &middot; Vention</div>
-              <p>Built a computer-vision proof of concept (video processing, text recognition), co-built an NLP proof of concept visualising internal business processes, and mentored colleagues on Apache Spark.</p>
+              <p>Built a computer-vision PoC (video processing, OCR) and co-built an NLP PoC mapping internal business processes; mentored colleagues on Apache Spark.</p>
             </div>
           </div>
 
@@ -413,7 +413,7 @@
             <div class="ledger-date">May 2019 – May 2022</div>
             <div class="ledger-content">
               <div class="ledger-role"><strong>Python &amp; Big Data Developer</strong> &middot; Credit Suisse</div>
-              <p>Built Java/Spring Boot authentication and authorisation services; extended a data-warehouse-over-lake platform from data-quality discovery to production; cut multirow cluster updates from minutes to milliseconds; sole interviewer and onboarding lead for a new Big Data team. <em>10&times; Rave Gold Bar &amp; IT Annual Rewards Winner (2020).</em></p>
+              <p>Built Java/Spring Boot authentication and authorisation services; extended a data-warehouse-over-lake platform from data-quality checks to production; cut multirow cluster updates from minutes to milliseconds; led interviewing and onboarding for a new Big Data team. <em>10&times; Rave Gold Bar; IT Annual Rewards Winner (2020).</em></p>
             </div>
           </div>
 
@@ -421,7 +421,7 @@
             <div class="ledger-date">May 2018 – Apr 2019</div>
             <div class="ledger-content">
               <div class="ledger-role"><strong>Junior Software Engineer</strong> &middot; EY GDS <span class="muted">(earlier roles 2013 – 2018)</span></div>
-              <p>Full-stack Java and TypeScript/Angular Big Data tooling, KPI visualisation portal, and a machine-learning proof of concept over Jira data. <em>EY GDS SPOT Award (2018).</em></p>
+              <p>Full-stack Java and TypeScript/Angular Big Data tooling, KPI portal, and an ML proof of concept over Jira data. <em>EY GDS SPOT Award (2018).</em></p>
             </div>
           </div>
         </div>
@@ -464,13 +464,11 @@
         <!-- Studio Bench note for incoming physical/digital sculptures & sketches -->
         <div class="studio-note" id="studio-note">
           <div class="studio-note-inner">
-            <span class="mono-tag accent-violet">On the Workbench</span>
-            <h3>Hardware &amp; Interactive Sculpture Notes</h3>
+            <span class="mono-tag accent-violet">Work in Progress</span>
+            <h3>Embedded Hardware Notes</h3>
             <p>
-              Currently prototyping embedded optical &amp; vision-driven sculptures — including a
-              global-shutter camera study (Raspberry Pi 5 + IMX296) and a transparent-OLED
-              3D Lissajous optical mirror ring (Raspberry Pi Pico 2). New videos and sketches
-              join this archive via <code>data/gallery.js</code>.
+              Prototyping two small hardware builds: a Raspberry Pi 5 + IMX296 global-shutter
+              camera study, and a Raspberry Pi Pico 2 transparent-OLED 3D Lissajous mirror ring.
             </p>
           </div>
         </div>

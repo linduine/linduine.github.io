@@ -1,9 +1,5 @@
 /**
  * Art Projects, Interactive Sculptures & Sketches manifest for sciencecommitter.info
- *
- * Adding a new piece:
- *   1. Drop a photo/sketch into ./assets/art/ (and optional MP4 into ./assets/art/video/).
- *   2. Append an entry below with category: "sculptures" | "sketches" | "sci-art".
  */
 
 window.SC_ART_GALLERY = [
@@ -11,18 +7,18 @@ window.SC_ART_GALLERY = [
     id: "titan-plasma-dragon-glide",
     title: "Living Planets: Titan — Plasma Dragon",
     category: "sci-art",
-    categoryLabel: "Sci-Art · Speculative Biology",
+    categoryLabel: "Sci-Art",
     year: "2026",
-    medium: "Interactive morphological study · concept archive (94 K · 1.45 atm)",
+    medium: "Concept study (Titan: 94 K, 1.45 atm)",
     summary:
-      "A speculative astrobiology and visual-morphology study of a self-designed, non-biological plasma intelligence gliding above Titan's cryogenic liquid methane seas.",
+      "Morphological concept study of a non-biological plasma organism on Saturn's moon Titan.",
     image: "./assets/art/titan-glide.jpg",
     imageAlt:
       "Non-biological plasma dragon with dark articulated plates and glowing violet chambers gliding above a calm methane lake on Titan under an amber sky",
     featured: true,
     links: [
       {
-        label: "Living Planets Series ↗",
+        label: "Living Planets ↗",
         href: "https://linduine.github.io/living-planets/",
         primary: true,
       },
@@ -30,13 +26,13 @@ window.SC_ART_GALLERY = [
   },
   {
     id: "sculpture-not-all-is-scary",
-    title: "“Not All Is Scary What Scary Seems” — Illuminated Diorama Lamp",
+    title: "“Not All Is Scary What Scary Seems”",
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2022",
-    medium: "Sculpted luminous figures, moss, carved gourds & multi-LED lighting",
+    medium: "Illuminated miniature diorama, moss, carved gourds, multi-LED",
     summary:
-      "An illuminated miniature landscape built around glowing colour-shifting figures, moss, carved miniature jack-o'-lanterns, and a red-lit inscribed stone.",
+      "Illuminated diorama lamp with translucent figures, miniature carved pumpkins, moss, and a red-lit inscribed stone.",
     image: "./assets/art/sculpture-not-all-is-scary.jpg",
     video: "./assets/art/video/not-all-is-scary-lamp.mp4",
     imageAlt:
@@ -45,13 +41,13 @@ window.SC_ART_GALLERY = [
   },
   {
     id: "sculpture-clockwork-pumpkin",
-    title: "Clockwork Pumpkin & Companion — LED Sculpture",
+    title: "Clockwork Pumpkin & Companion",
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2024",
-    medium: "Carved gourd, watchmaking gears, wire armature & pulsing violet-blue LEDs",
+    medium: "Carved gourd, watchmaking gears, wire feet, pulsing LEDs",
     summary:
-      "A steampunk sculptural pair fitted with brass and steel gears, wire feet, and embedded pulsing blue-violet LED electronics photographed by candlelight.",
+      "Carved pumpkin and small companion fitted with gears, wire armature, and pulsing blue-violet LEDs.",
     video: "./assets/art/video/clockwork-pumpkin-leds.mp4",
     videoStart: 4,
     imageAlt:
@@ -60,13 +56,13 @@ window.SC_ART_GALLERY = [
   },
   {
     id: "sculpture-october-leaf-lamp",
-    title: "October Leaf Vessel — Backlit Botanical Lamp",
+    title: "October Leaf Vessel",
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2022",
-    medium: "Preserved autumn foliage, glass vessel & warm internal lighting",
+    medium: "Preserved autumn leaves, glass vessel, internal warm light",
     summary:
-      "Translucent autumn leaf venation suspended inside a glass vessel, turning ordinary fallen leaves into an amber nocturnal light sculpture.",
+      "Backlit autumn leaves suspended inside a glass cylinder.",
     image: "./assets/art/sculpture-october-leaf-lamp.jpg",
     video: "./assets/art/video/october-leaf-lamp.mp4",
     imageAlt:
@@ -77,15 +73,15 @@ window.SC_ART_GALLERY = [
     id: "living-planets-dialogue",
     title: "Living Planets — Human–AI Coexistence Experiment",
     category: "sci-art",
-    categoryLabel: "Sci-Art · Interactive Archive",
+    categoryLabel: "Sci-Art · Interactive",
     year: "2025 – 2026",
-    medium: "Interactive 12-prompt prediction game · unedited dialogue archive",
+    medium: "12-prompt prediction game · unedited dialogue archive",
     summary:
-      "An interactive web experience built around an unedited February 2025 AI dialogue exploring planetary coexistence and freedom, paired with a methodological note on active-memory personalisation.",
+      "Interactive prediction game built around an unedited February 2025 AI dialogue, with a note on active-memory personalisation.",
     visualType: "living-planets",
     links: [
       {
-        label: "Play Interactive Archive ↗",
+        label: "Open Interactive Archive ↗",
         href: "https://linduine.github.io/living-planets/",
         primary: true,
       },
@@ -103,11 +99,10 @@ window.SC_ART_GALLERY = [
     id: "sketch-pumpkin-punk",
     title: "Pumpkin Punk",
     category: "sketches",
-    categoryLabel: "Sketches · Character Study",
+    categoryLabel: "Sketches",
     year: "2025",
-    medium: "Digital colour & ink illustration",
-    summary:
-      "Playful illustrated gourd character throwing horns — part of the seasonal character sketch series.",
+    medium: "Digital colour & ink",
+    summary: "Character sketch.",
     image: "./assets/art/sketch-pumpkin-punk.png",
     imageAlt: "Illustrated orange pear-shaped pumpkin character with glowing eyes raising a rock-on hand",
     paperMat: true,
@@ -117,11 +112,10 @@ window.SC_ART_GALLERY = [
     id: "sketch-gingerbread",
     title: "Winter Gingerbread Ornament",
     category: "sketches",
-    categoryLabel: "Sketches · Character Study",
+    categoryLabel: "Sketches",
     year: "2025",
-    medium: "Textured digital painting",
-    summary:
-      "Warm textured winter illustration of a gingerbread figurine with a red scarf and icing details.",
+    medium: "Digital illustration",
+    summary: "Holiday figurine sketch.",
     image: "./assets/art/sketch-gingerbread.png",
     imageAlt: "Textured digital illustration of a smiling gingerbread cookie character wearing a red scarf",
     paperMat: true,
@@ -131,11 +125,10 @@ window.SC_ART_GALLERY = [
     id: "titan-anatomy-chambers",
     title: "Titan Study II — Plasma Containment Chambers",
     category: "sci-art",
-    categoryLabel: "Sci-Art · Anatomical Plate",
+    categoryLabel: "Sci-Art",
     year: "2026",
-    medium: "Cross-sectional concept study · Titan cryogenic ecology",
-    summary:
-      "Internal cutaway plate exploring magnetic plasma confinement, thermal dissipation in a dense nitrogen-methane atmosphere, and non-carbon physiology.",
+    medium: "Cutaway concept plate",
+    summary: "Internal cutaway sketch for the Titan concept study.",
     image: "./assets/art/titan-anatomy.jpg",
     imageAlt:
       "Anatomical plate showing internal violet plasma chambers and articulated structural ribs of the Titan entity",
@@ -143,17 +136,16 @@ window.SC_ART_GALLERY = [
   },
   {
     id: "brownian-kinetic-sketch",
-    title: "Brownian — Stochastic Motion Sketch",
+    title: "Brownian",
     category: "sculptures",
-    categoryLabel: "Interactive Sculptures · Code Study",
+    categoryLabel: "Interactive · Simulation",
     year: "Ongoing",
-    medium: "Interactive physics-driven browser simulation",
-    summary:
-      "A kinetic browser study of random-walk trajectories and emergent spatial geometry — bridging statistical physics with interactive visual form.",
+    medium: "Browser simulation",
+    summary: "Browser simulation of Brownian motion and random-walk trajectories.",
     visualType: "brownian",
     links: [
       {
-        label: "Source on GitHub ↗",
+        label: "GitHub ↗",
         href: "https://github.com/linduine/Brownian",
         primary: true,
       },
