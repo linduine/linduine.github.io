@@ -30,9 +30,9 @@ window.SC_ART_GALLERY = [
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2023",
-    medium: "3D-printed housing, magnetic electrical contact base, LED",
+    medium: "3D-printed housing, magnetic contact base, LED",
     summary:
-      "3D-printed miniature lamp post with a detachable magnetic rotary contact dock that powers the hanging acorn lantern when seated.",
+      "Detachable miniature lamp post — powers on when seated on its magnetic dock.",
     video: "./assets/art/video/magnetic-acorn-lantern.mp4",
     videoStart: 2,
     imageAlt:
@@ -41,13 +41,12 @@ window.SC_ART_GALLERY = [
   },
   {
     id: "sculpture-ludibrium-raven",
-    title: "Ludibrium — Motorized Raven",
+    title: "Ludibrium",
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2023",
-    medium: "Motorized head mechanism, emerald LED eyes, feathers, painted orb",
-    summary:
-      "Motorized feathered raven sculpture with glowing green eyes turning slowly over a crimson orb.",
+    medium: "Motorized head, LED eyes, mixed media",
+    summary: "Small animatronic raven sculpture.",
     video: "./assets/art/video/ludibrium-raven.mp4",
     videoStart: 6,
     imageAlt:
@@ -56,13 +55,12 @@ window.SC_ART_GALLERY = [
   },
   {
     id: "sculpture-moominmamma-heartbeat",
-    title: "Moominmamma with a Beating Heart",
+    title: "Moominmamma",
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2023",
-    medium: "Needle-felted wool, embedded pulsing heartbeat LED circuit",
-    summary:
-      "Hand-felted Moominmamma holding a wool heart with an embedded red LED pulsing in a heartbeat rhythm.",
+    medium: "Needle-felted wool, pulsing LED",
+    summary: "Wool figurine with an embedded heartbeat light.",
     video: "./assets/art/video/moominmamma-heartbeat.mp4",
     videoStart: 5,
     imageAlt:
@@ -75,9 +73,8 @@ window.SC_ART_GALLERY = [
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2022",
-    medium: "Illuminated miniature diorama, moss, carved gourds, multi-LED",
-    summary:
-      "Illuminated diorama lamp with translucent figures, miniature carved pumpkins, moss, and a red-lit inscribed stone.",
+    medium: "Illuminated diorama, moss, carved gourds, multi-LED",
+    summary: "Miniature night-light diorama.",
     image: "./assets/art/sculpture-not-all-is-scary.jpg",
     video: "./assets/art/video/not-all-is-scary-lamp.mp4",
     imageAlt:
@@ -90,9 +87,8 @@ window.SC_ART_GALLERY = [
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2024",
-    medium: "Carved gourd, watchmaking gears, wire feet, pulsing LEDs",
-    summary:
-      "Carved pumpkin and small companion fitted with gears, wire armature, and pulsing blue-violet LEDs.",
+    medium: "Carved gourd, watchmaking gears, pulsing LEDs",
+    summary: "Gears and pulsing blue-violet LEDs.",
     video: "./assets/art/video/clockwork-pumpkin-leds.mp4",
     videoStart: 4,
     imageAlt:
@@ -101,13 +97,12 @@ window.SC_ART_GALLERY = [
   },
   {
     id: "sculpture-felted-moon-cloud",
-    title: "Night-Sky Felted Cloud",
+    title: "Night-Sky Cloud",
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2023",
-    medium: "Needle-felted wool, violet crescent moon & star LEDs",
-    summary:
-      "Soft needle-felted wool cloud lit from within by a violet crescent moon and cool blue star LEDs.",
+    medium: "Needle-felted wool, LEDs",
+    summary: "Illuminated moon and stars inside felted wool.",
     video: "./assets/art/video/felted-moon-cloud.mp4",
     videoStart: 3,
     imageAlt:
@@ -120,9 +115,8 @@ window.SC_ART_GALLERY = [
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2023",
-    medium: "Translucent boat vessel, sculpted tree, dried citrus, micro-LEDs",
-    summary:
-      "Blue-lit translucent vessel holding a painted pine tree with micro fairy lights, pinecones, and a miniature owl.",
+    medium: "Translucent vessel, sculpted tree, micro-LEDs",
+    summary: "Winter diorama lamp.",
     video: "./assets/art/video/winter-boat-lantern.mp4",
     videoStart: 2,
     imageAlt:
