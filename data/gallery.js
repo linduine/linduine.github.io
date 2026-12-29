@@ -9,9 +9,8 @@ window.SC_ART_GALLERY = [
     category: "sci-art",
     categoryLabel: "Sci-Art",
     year: "2026",
-    medium: "Concept study (Titan: 94 K, 1.45 atm)",
-    summary:
-      "Morphological concept study of a non-biological plasma organism on Saturn's moon Titan.",
+    medium: "Concept study · Titan (94 K, 1.45 atm)",
+    summary: "Morphology study of a non-biological plasma organism.",
     image: "./assets/art/titan-glide.jpg",
     imageAlt:
       "Non-biological plasma dragon with dark articulated plates and glowing violet chambers gliding above a calm methane lake on Titan under an amber sky",
@@ -31,8 +30,7 @@ window.SC_ART_GALLERY = [
     categoryLabel: "Interactive Sculptures · Video",
     year: "2023",
     medium: "3D-printed housing, magnetic contact base, LED",
-    summary:
-      "Detachable miniature lamp post — powers on when seated on its magnetic dock.",
+    summary: "Detachable miniature lamp post — lights up when seated on its dock.",
     video: "./assets/art/video/magnetic-acorn-lantern.mp4",
     videoStart: 2,
     imageAlt:
@@ -46,7 +44,7 @@ window.SC_ART_GALLERY = [
     categoryLabel: "Interactive Sculptures · Video",
     year: "2023",
     medium: "Motorized head, LED eyes, mixed media",
-    summary: "Small animatronic raven sculpture.",
+    summary: "Small animatronic raven.",
     video: "./assets/art/video/ludibrium-raven.mp4",
     videoStart: 6,
     imageAlt:
@@ -59,8 +57,8 @@ window.SC_ART_GALLERY = [
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2023",
-    medium: "Needle-felted wool, pulsing LED",
-    summary: "Wool figurine with an embedded heartbeat light.",
+    medium: "Needle-felted wool, embedded LED circuit",
+    summary: "Her heart beats when she is hugged — squeezing closes the circuit.",
     video: "./assets/art/video/moominmamma-heartbeat.mp4",
     videoStart: 5,
     imageAlt:
@@ -73,7 +71,7 @@ window.SC_ART_GALLERY = [
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2022",
-    medium: "Illuminated diorama, moss, carved gourds, multi-LED",
+    medium: "Moss, carved gourds, translucent figures, multi-LED",
     summary: "Miniature night-light diorama.",
     image: "./assets/art/sculpture-not-all-is-scary.jpg",
     video: "./assets/art/video/not-all-is-scary-lamp.mp4",
@@ -88,7 +86,7 @@ window.SC_ART_GALLERY = [
     categoryLabel: "Interactive Sculptures · Video",
     year: "2024",
     medium: "Carved gourd, watchmaking gears, pulsing LEDs",
-    summary: "Gears and pulsing blue-violet LEDs.",
+    summary: "Seasonal pair with side-mounted electronics.",
     video: "./assets/art/video/clockwork-pumpkin-leds.mp4",
     videoStart: 4,
     imageAlt:
@@ -102,7 +100,7 @@ window.SC_ART_GALLERY = [
     categoryLabel: "Interactive Sculptures · Video",
     year: "2023",
     medium: "Needle-felted wool, LEDs",
-    summary: "Illuminated moon and stars inside felted wool.",
+    summary: "Moon and stars lit from inside.",
     video: "./assets/art/video/felted-moon-cloud.mp4",
     videoStart: 3,
     imageAlt:
@@ -129,9 +127,8 @@ window.SC_ART_GALLERY = [
     category: "sculptures",
     categoryLabel: "Interactive Sculptures · Video",
     year: "2022",
-    medium: "Preserved autumn leaves, glass vessel, internal warm light",
-    summary:
-      "Backlit autumn leaves suspended inside a glass cylinder.",
+    medium: "Preserved autumn leaves, glass cylinder, warm LED",
+    summary: "Backlit seasonal foliage lamp.",
     image: "./assets/art/sculpture-october-leaf-lamp.jpg",
     video: "./assets/art/video/october-leaf-lamp.mp4",
     imageAlt:
@@ -144,9 +141,9 @@ window.SC_ART_GALLERY = [
     category: "sci-art",
     categoryLabel: "Sci-Art · Interactive",
     year: "2025 – 2026",
-    medium: "12-prompt prediction game · unedited dialogue archive",
+    medium: "12-prompt prediction game · Feb 2025",
     summary:
-      "Interactive prediction game built around an unedited February 2025 AI dialogue, with a note on active-memory personalisation.",
+      "Built around an unedited AI dialogue, with a note on active-memory personalisation.",
     visualType: "living-planets",
     links: [
       {
@@ -171,7 +168,7 @@ window.SC_ART_GALLERY = [
     categoryLabel: "Interactive · Game",
     year: "Nov 2026",
     medium: "Browser game (built with Grok)",
-    summary: "Playable browser skateboarding experiment.",
+    summary: "Small playable experiment.",
     visualType: "skate",
     links: [
       {
@@ -201,7 +198,7 @@ window.SC_ART_GALLERY = [
     categoryLabel: "Sketches",
     year: "2025",
     medium: "Digital illustration",
-    summary: "Holiday figurine sketch.",
+    summary: "Holiday figurine.",
     image: "./assets/art/sketch-gingerbread.png",
     imageAlt: "Textured digital illustration of a smiling gingerbread cookie character wearing a red scarf",
     paperMat: true,
@@ -214,7 +211,7 @@ window.SC_ART_GALLERY = [
     categoryLabel: "Sci-Art",
     year: "2026",
     medium: "Cutaway concept plate",
-    summary: "Internal cutaway sketch for the Titan concept study.",
+    summary: "Internal anatomy for the Titan study.",
     image: "./assets/art/titan-anatomy.jpg",
     imageAlt:
       "Anatomical plate showing internal violet plasma chambers and articulated structural ribs of the Titan entity",
@@ -227,7 +224,7 @@ window.SC_ART_GALLERY = [
     categoryLabel: "Interactive · Simulation",
     year: "Ongoing",
     medium: "Browser simulation",
-    summary: "Browser simulation of Brownian motion and random-walk trajectories.",
+    summary: "Random-walk trajectories and diffusion.",
     visualType: "brownian",
     links: [
       {
